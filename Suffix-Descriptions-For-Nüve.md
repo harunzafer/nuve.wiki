@@ -1,3 +1,19 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 id | Short Description | surfaces | Örnekler | Zemberek Equivalent
 ----- | ----- | ----- | ----- | -----
 IC_COGUL_lAr | Plural | lar, ler,  | kitaplar, kalemler | ISIM_COGUL_LER
