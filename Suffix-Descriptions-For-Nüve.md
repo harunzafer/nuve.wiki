@@ -14,7 +14,7 @@
 
 
 
-id | Short Description | surfaces | Örnekler | Zemberek Equivalent
+id | Short Description | surfaces | Examples | Zemberek Equivalent
 ----- | ----- | ----- | ----- | -----
 IC_COGUL_lAr | Plural | lar, ler,  | kitaplar, kalemler | ISIM_COGUL_LER
 IC_SAHIPLIK_BEN_(U)m | 1st person singular possessive | ım, im, um, üm, m,  | kalemim, kitabım, köyüm, okulum, günlüğüm, masam | ISIM_SAHIPLIK_BEN_IM
